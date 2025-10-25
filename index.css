@@ -3,7 +3,7 @@ body{
     display: flex;
     flex-direction: column;
 }
-ul, a{
+ul, a, h3, p{
     list-style: none;
     text-decoration: none;
     color: white;    
@@ -24,6 +24,21 @@ ul, a{
     
 }
 .top{
+    display: flex;
+    justify-content: space-around;
     background-color: #1F2937;
+
 }
 
+.text{
+
+}
+button{
+    color: white;
+    font-weight: bold;
+    background-color: #3882f6;
+    border: 0px;
+    padding: 5px 17px 5px 17px;
+    border-radius: 7px;
+    max-width: 200px;
+}

@@ -2,35 +2,77 @@ body{
     font-family: 'Roboto', sans-serif;
     display: flex;
     flex-direction: column;
+    margin: 0;
 }
-ul, a, h3, p{
+ul, a, p{
     list-style: none;
     text-decoration: none;
     color: white;    
+       
 }
+ul{
+    display: flex; 
+    
+}
+li{
+    padding-left: 17px;
+}
+.h, .one{
+    padding: 0;
+}
+.h{
+    color: #f9faf8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+
 .header{
     background-color: #1F2937;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     
         
 }
 .left{
     display: flex;
+    font-weight: bold;
+    font-size: 24px;
+    color: #f9faf8;
 }
 .right{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
+    align-items: center;
+    font-size:18px;
+    color: #e5e7eb;
+    
+
+    
+    
+    
+    
     
 }
 .top{
-    display: flex;
+    display: flex;    
     justify-content: space-around;
     background-color: #1F2937;
 
 }
 
 .text{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    justify-content: space-around;
+    
+
+}
+.image{
+    display: flex;
+    justify-content: center;
+    
 
 }
 button{
@@ -40,5 +82,7 @@ button{
     border: 0px;
     padding: 5px 17px 5px 17px;
     border-radius: 7px;
-    max-width: 200px;
+    max-width: 100px;
+    flex-shrink: 0;
 }
+

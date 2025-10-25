@@ -20,7 +20,10 @@ ul, a{
 }
 .right{
     display: flex;
-    justify-content: flex-end;
-    padding: 10px;
-
+    justify-content: space-around;
+    
 }
+.top{
+    background-color: #1F2937;
+}
+

@@ -12,6 +12,7 @@ ul, a, p{
 }
 ul{
     display: flex; 
+    padding: 0;
     
 }
 li{
@@ -39,12 +40,15 @@ li{
     
 }
 
-.header{
+.header, .footer{
     background-color: #1F2937;
     display: flex;
     justify-content: space-around;
     
-        
+  
+}
+.footer{
+    padding: 25px 0px 25px 0px;
 }
 .left, .right{
     display: flex;
@@ -55,25 +59,19 @@ li{
     font-weight: bold;
     font-size: 24px;
     color: #f9faf8;
+   
 }
 .right{
     align-items: center;
     font-weight: lighter;
     font-size:18px;
-    color: #e5e7eb;
-    
-
-    
-    
-    
-    
-    
+    color: #e5e7eb;    
 }
 .top{
     display: flex;    
-    justify-content: center;
+    justify-content: space-around;
     background-color: #1F2937;
-    padding: 75px;
+    padding: 100px 150px 100px 150px;
 
 }
 
@@ -82,15 +80,20 @@ li{
     flex-direction: column;
     max-width: 400px;
     align-content: center;
-    margin-right: 20%;
+    
     
 
 }
 /* chnge it for te css also */
 .images{
-    width: 600px;
-    height: 300px;
-    background-color: gray;
+    display: flex;
+    align-items: center;
+    border: solid #1F2937;
+    
+    
+    
+    
+    
 
 }
 button{  
@@ -117,27 +120,27 @@ button{
 
 }
 #image{
-    width: 170px;
-    height: 175px;
+    width: 300px;
+    height: 225px;
     border-radius: 20px;
     border: 7px;
     background-color: white;
-    border: 4px solid #3882f6;
+    
     
     /* chabge so that its blue on white*/
     
 }
 .container{
     display: flex;
-    justify-content:center;
+    justify-content:space-around;
     gap: 50px;
-    margin-bottom: 100px;
+    margin: 0px 300px 300px 100px;
 }
 .alt{
     text-align: center;
     display: flex;
     flex-wrap: wrap;
-    width: 170px;
+    width: 300px;
     color:gray;
     
     
